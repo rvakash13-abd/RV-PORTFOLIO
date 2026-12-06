@@ -1226,6 +1226,40 @@
   </div>
 </div>
 
+<div class="project-card reveal">
+  <div class="project-img" style="width:100%; height:220px; overflow:hidden;">
+    <div class="project-badge">IoT / Automation</div>
+    <img src="medex.jpg" class="product-img"
+         style="width:100%; height:100%; object-fit:cover; object-position:center; display:block;">
+  </div>
+
+  <div class="project-body">
+    <div class="project-title">MEDEX – AI-Powered Smart Vending Machine</div>
+
+    <div class="project-desc">
+      An intelligent automated medicine dispensing system designed to
+      simplify medicine distribution through a smart vending mechanism,
+      Bluetooth-based mobile communication, and automated DC motor control.
+    </div>
+
+    <div class="project-tags">
+      <span class="tag">Arduino Uno</span>
+      <span class="tag">ESP32</span>
+      <span class="tag">Embedded C/C++</span>
+      <span class="tag">DC Motors</span>
+      <span class="tag">L298N</span>
+      <span class="tag">Bluetooth</span>
+    </div>
+
+    <div class="project-links">
+      <a class="btn-o" href="https://github.com/rvakash13-abd" target="_blank">GitHub</a>
+      <button class="btn-op" onclick="openModal('medex')">Details</button>
+    </div>
+  </div>
+</div>
+
+
+
       <div class="project-card reveal">
   <div class="project-img" style="width:100%; height:220px; overflow:hidden;">
     <div class="project-badge">FinTech</div>
@@ -1886,6 +1920,39 @@ const projectData = {
     'Serial Communication / IoT Protocols – Connects sensors, audio module, and mobile app'
   ],
   working: 'The robot uses a PIR motion sensor to detect human movement. When motion is detected, the DFPlayer Mini triggers an alert or voice message through the speaker. The robot can also be manually controlled through a mobile app and can stream live video using the camera module. This makes the system suitable for both security monitoring and smart automation, along with cleaning support.',
+  github: 'https://github.com/rvakash13-abd'
+},
+medex: {
+  title: 'MEDEX – AI-Powered Smart Vending Machine',
+  badge: 'IoT / Automation',
+
+  desc: 'An intelligent automated medicine vending system designed to simplify and streamline medicine dispensing. MEDEX integrates embedded hardware, automated DC motor mechanisms, and Bluetooth-based mobile communication to provide a smart and user-friendly medicine dispensing experience.',
+
+  tags: ['Arduino Uno', 'Embedded C/C++', 'DC Motors', 'L298N', 'Bluetooth', 'IoT'],
+
+  features: [
+    'Automated medicine dispensing mechanism',
+    'DC motor-based medicine delivery system',
+    'Bluetooth-based wireless communication',
+    'Mobile-based medicine selection and quantity control',
+    'Multiple medicine selection options',
+    'Automated motor control using L298N motor drivers',
+    'LCD display for system status and user interaction',
+    'Controlled dispensing based on selected medicine and quantity'
+  ],
+
+  software: [
+    'Embedded C/C++ – Arduino programming and hardware control',
+    'Arduino Uno – Main controller for the vending machine',
+    'HC-05 Bluetooth – Wireless communication with the mobile application',
+    'L298N Motor Driver – Controls DC motors for medicine dispensing',
+    'DC Gear Motors – Automated medicine dispensing mechanism',
+    'LiquidCrystal_I2C – Displays medicine selection and system status',
+    'SoftwareSerial – Handles Bluetooth serial communication'
+  ],
+
+  working: 'MEDEX operates by allowing users to select a medicine and specify the required quantity through a Bluetooth-connected mobile interface. The selection is transmitted to the Arduino Uno, which processes the command and controls the corresponding DC motor through the L298N motor drivers. The motor operates for a controlled duration to dispense the selected medicine. An LCD provides feedback about the system status and dispensing process.',
+
   github: 'https://github.com/rvakash13-abd'
 },
  sentinel: {
